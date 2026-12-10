@@ -25,4 +25,4 @@ permissions:
 
 jobs:
   current:
-    uses: go-fleettools/fleettools/.github/workflows/docs-current.yml@a99a491b3053d6cb94265b65e12846e27acdee2e # main
+    uses: go-fleettools/fleettools/.github/workflows/docs-current.yml@0a34a6d80a2709f388423dd3471fa3459b270ae8 # main
